@@ -1,0 +1,1 @@
+Welcome to the l2jserver2-gs wiki!
