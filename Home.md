@@ -1,1 +1,1 @@
-Welcome to the l2jserver2-gs wiki!
+This the l2jserver2 wiki.
