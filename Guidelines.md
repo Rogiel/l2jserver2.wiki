@@ -1,7 +1,7 @@
 ### Never use singleton
 Ok, singletons are easy, but so are unmodular. With singleton you cannot change implementations neither have two or more interchangeable implementations. Since we don't use singleton, we use something that can emulate it. That's Google Guice ([[http://code.google.com/p/google-guice/]]): with it, we can inject all the dependencies during service construction and let the framework deal with circular dependencies and any other issue.
 ### Document everything
-Don't forget to javadoc classes! Even if it is something trivial, is important to have the whole code documented. Something that looks obvious to you, might not look to others.
+Don't forget to javadoc classes! Even if it is something trivial, is important to have the whole code documented. Something that looks obvious to you, might not look to others. Obviously, you should always use english.
 And besides an fully documented code looks awesome!
 ### Everything is a service
 Everything in the server is a service: network, logging, VFS, templates, character control, NPC control, AI, etc. **Don't ever implement business outside a service!** Packets are not supposed to do anything but interpret data.
