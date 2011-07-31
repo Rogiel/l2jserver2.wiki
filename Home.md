@@ -28,6 +28,7 @@ This the l2jserver2 wiki. See above for more information about the project.
 * [[Pet]] - [[PetID]] - [[PetTemplate]]
 * [[Item]] - [[ItemID]] - [[ItemTemplate]]
 * [[NPC]] - [[NPCID]] - [[NPCTemplate]]
+* [[Skill]] - [[SkillID]] - [[SkillTemplate]]
 
 # World Events
 //TODO
