@@ -1,4 +1,4 @@
-This is an implementation of [[DatabaseService]] that provides an layer to JDBC database layer.
+This is an implementation of [[DatabaseService]] that provides an layer to JDBC.
 
 ## Internal specification
 ### The `[[Query]]` object
