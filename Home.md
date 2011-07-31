@@ -3,7 +3,7 @@ This the l2jserver2 wiki. See above for more information about the project.
 * [[Guidelines]]
 
 # Services
-* Core: [[VFSService]], [[LoggingService]], [[ThreadService]], [[ExceptionService]], [[ConfigurationService]], [[CacheService]]
+* Core: [[VFSService]], [[LoggingService]], [[ThreadService]], [[ExceptionService]], [[ConfigurationService]] and [[CacheService]]
 * [[NetworkService]], [[BlowfishKeygenService]] and [[GameGuardService]]
 * [[ChatService]] and [[ChatLoggingService]]
 * [[SpawnService]]
