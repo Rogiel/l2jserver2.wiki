@@ -31,10 +31,9 @@ This the l2jserver2 wiki. See above for more information about the project.
 * [[Skill]] - [[SkillID]] - [[SkillTemplate]]
 
 # ID management
-* [[IDProvider]]
+* [[ID]], [[ObjectID]] and [[AbstractCompoundID]]
+* [[IDProvider]] and [[ObjectIDResolver]]
 * [[IDAllocator]]: [[BitSetIDAllocator]] (default)
-* [[IDResolver]]
-* [[AbstractCompoundID]]
 
 # World Events
 //TODO
