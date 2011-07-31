@@ -4,7 +4,7 @@ This service is implementation of the Lineage II protocol and will do the follow
 
 * Listen in the network port (default is **7777** for game server);
 * Process incoming connections and filter them for blocked IPs (not yet implemented);
-* Handshake with the client and enable cryptography;
+* Handshake with the client and enable [[Cryptography]];
 * Read incoming packets, decrypt and parse them into a [[ClientPacket]];
 * Write outgoing packets [[ServerPacket]] and encrypt them;
 * (**_optional_**) Validate [[GameGuard]] responses (see [[GameGuardService]]);
