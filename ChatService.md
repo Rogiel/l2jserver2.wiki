@@ -4,7 +4,7 @@ Chat are divided into channels, each of those are respective to an determined se
 
 There is also [[PrivateChatChannel]] that provide messaging capabilities among two players only. One will be the sender and one will be the receiver. In most situations, messages sent will not be sent back to the sender. In this type of channel, the message is guarantee to be received by the other player, if he is not available [[ChatTargetOfflineServiceException]] will be thrown.
 
-Unless otherwise specified, all messages sent in any channel must be logged by [[ChatLoggingService]]
+All messages sent in any channel must be logged by [[ChatLoggingService]] unless it is refused by an [[ChatChannelFilter]].
 
 ## Chat ban
 If the sender is chat banned and tries to send a message [[ChatBanActiveChatServiceException]] will be thrown.
