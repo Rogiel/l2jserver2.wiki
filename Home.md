@@ -1,6 +1,6 @@
 This the l2jserver2 wiki. See above for more information about the project.
 
-* [[Guidelines]]
+* [[Developer guidelines]]
 
 # Services
 * Core: [[VFSService]], [[LoggingService]], [[ThreadService]], [[ExceptionService]], [[ConfigurationService]] and [[CacheService]]
