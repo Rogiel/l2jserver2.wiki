@@ -7,3 +7,6 @@ As an example, once a new [[NPC]] is spawned, it is registered within this servi
 World event dispatching is handled by [[WorldEventDispatcher]].
 
 [[ObjectID]] object management is done through [[WorldIDService]] that can be used to cache those IDs.
+
+# Official implementations
+* [[WorldServiceImpl]] **Default**
