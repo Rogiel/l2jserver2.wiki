@@ -3,11 +3,12 @@ There are several ways you can start helping the project. To begin with, you can
 # Developer
 If you know Java you can help us develop the server core! Using GitHub that is an easy thing:
 
-1. [Fork](http://help.github.com/fork-a-repo/) our project;
-2. Implement any [missing functionality](https://github.com/l2jserver2/l2jserver2-gs/issues?labels=Implementation&sort=created&direction=desc&state=open&page=1) or fix a known [issue](https://github.com/l2jserver2/l2jserver2-gs/issues?labels=Bug&sort=created&direction=desc&state=open&page=1);
-3. Push your changes to your private repository (the one that was created with the fork);
-4. [Request a pull](http://help.github.com/send-pull-requests/) from your repository to our main;
-5. Wait for an answer and we will approve your changes as soon as possible.
+1. [Set up git](http://help.github.com/set-up-git-redirect)
+2. [Fork](http://help.github.com/fork-a-repo/) our project;
+3. Implement any [missing functionality](https://github.com/l2jserver2/l2jserver2-gs/issues?labels=Implementation&sort=created&direction=desc&state=open&page=1) or fix a known [issue](https://github.com/l2jserver2/l2jserver2-gs/issues?labels=Bug&sort=created&direction=desc&state=open&page=1);
+4. Push your changes to your private repository (the one that was created with the fork);
+5. [Request a pull](http://help.github.com/send-pull-requests/) from your repository to our main;
+6. Wait for an answer and we will approve your changes as soon as possible.
 
 If there is any issue with your committed code, you will be notified in the pull request comments.
 
