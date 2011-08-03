@@ -51,7 +51,6 @@ In this project, I have tried to address all the issues of L2J and tried to stil
 * [[IDAllocator]]: [[BitSetIDAllocator]] (default)
 
 # World Events
-## General
 * [[SpawnEvent]]
 * [[UnspawnEvent]]
 
