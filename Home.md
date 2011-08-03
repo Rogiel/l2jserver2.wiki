@@ -52,3 +52,7 @@ In this project, I have tried to address all the issues of L2J and tried to stil
 
 # World Events
 //TODO
+
+# Protocol
+* [[ClientPacket]]
+* [[ServerPacket]]
