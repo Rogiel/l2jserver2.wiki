@@ -1,0 +1,1 @@
+This [[VFS Service|VFSService]] implementation uses Java 7 native NIO.2 classes in order to access any supported File System.

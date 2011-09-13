@@ -1,0 +1,1 @@
+Exception thrown by [[CharacterService]] when trying to unjail an character that is not in jail.

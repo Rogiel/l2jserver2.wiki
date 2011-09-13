@@ -1,0 +1,1 @@
+Exception thrown by [[CharacterService]] when trying to perform certain actions such as walk to non-jail locations or trade.

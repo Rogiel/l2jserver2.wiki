@@ -31,5 +31,13 @@ If the sender is chat banned and tries to send a message
 Messages are received (from the clients) with [[CM_CHAT]] and sent
 (to the clients) with [[SM_CHAT]].
 
+# Exceptions
+* [[CannotChatToSelfChatServiceException]] if trying to send a private
+message to itself
+* [[ChatBanActiveChatServiceException]] if sending a message while chat
+ban is active
+* [[ChatTargetOfflineServiceException]] if chat target is offline
+* [[TargetNotFoundChatServiceException]] if chat target is not found
+
 # Official implementations
 * [[SimpleChatService]] **Default**
