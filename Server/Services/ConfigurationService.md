@@ -25,3 +25,4 @@ storage engine in order to retrieve or update the property.
 
 # Official implementations
 * [[ProxyConfigurationService]] **Default**
+* [[XMLConfigurationService]] uses a single XML file for all configuration
