@@ -1,6 +1,6 @@
 If you wish to install the game server you will need to have Java 6 installed in your computer. The emulator is developed to be compatible with any Java 6 JVM, that includes Oracle JVM (the "official" one) and OpenJDK.
 
-Server pre-compiled binaries can be download at: https://github.com/l2jserver2/l2jserver2-gs/downloads
+Server pre-compiled binaries can be download at: http://maven.l2jserver2.com/com/l2jserver/l2jserver2-gameserver/
 
 # The environment
 ## Java Virtual Machine
