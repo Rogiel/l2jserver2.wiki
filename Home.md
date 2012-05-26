@@ -7,6 +7,7 @@ In this project, I have tried to address all the issues of L2J and tried to stil
 * [[Developer guidelines]]
 * [[Installing]]
 * [[How to start helping]]
+* [[Development Plan]]
 
 # Services
 * Core: [[VFSService]], [[LoggingService]], [[ThreadService]], [[ExceptionService]], [[ConfigurationService]] and [[CacheService]]
