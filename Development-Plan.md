@@ -5,6 +5,7 @@ _Please note that milestones working plans can change, be extended or reduced._
 * Complete AI API design
 * Complete Skill API design
 * Administrator commands
+* Login Server implementation
 
 
 **Milestone II (AI and Skills)**
