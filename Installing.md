@@ -1,7 +1,5 @@
 If you wish to install the game server you will need to have Java 6 installed in your computer. The emulator is developed to be compatible with any Java 6 JVM, that includes Oracle JVM (the "official" one) and OpenJDK.
 
-Server pre-compiled binaries can be download at: http://maven.l2jserver2.com/com/l2jserver/l2jserver2-gameserver/
-
 # The environment
 ## Java Virtual Machine
 * Download any Java Runtime, preferable Oracle's proprietary at http://www.java.com/
@@ -23,6 +21,7 @@ In order to start running your server there's not much that need to be done. Onc
 ## Login server
 * Create a new MySQL database for login server;
 * Assign a new username and password to the database (optional);
+* [Download](https://github.com/l2jserver2/l2jserver2/downloads) the patched binary from GitHub;
 * Extract login server binary and edit `login/config/loginserver.properties` file replacing highlighted fields:
 
     >URL = jdbc:mysql://localhost/`database name here`
